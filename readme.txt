@@ -21,7 +21,7 @@ WPCopyRights WordPress防止复制版权插件，可以设置禁止右键、选�
 2. 可以设置管理员、登录用户不限制
 3. 可放心特定页面、文章不限制
 
-插件更多详细介绍和安装：[https://www.lezaiyun.com/811.html](https://www.lezaiyun.com/811.html)
+插件更多详细介绍和安装：[https://www.laojiang.me/5931.html](https://www.laojiang.me/5931.html)
 
 ## 网站支持
 

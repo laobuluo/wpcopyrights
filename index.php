@@ -1,11 +1,11 @@
 <?php
 /**
 Plugin Name: WPCopyRights网站防复制插件
-Plugin URI: https://www.lezaiyun.com/811.html
+Plugin URI: https://www.laojiang.me/5931.html
 Description: 功能强大的WordPress网站防复制插件，支持多种防护方式。公众号：老蒋朋友圈
 Version: 6.3
 Author: 老蒋和他的小伙伴
-Author URI: https://www.lezaiyun.com
+Author URI: https://www.laojiang.me
 */
 
 if (!defined('ABSPATH')) {

@@ -40,7 +40,7 @@ settings_errors('wp_copy_rights_messages');
 
 <div class="wrap">
     <h1><?php echo esc_html(get_admin_page_title()); ?></h1>
-    <p>在这里，定义版权保护的设置机制。<a href="https://www.lezaiyun.com/811.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>
+    <p>在这里，定义版权保护的设置机制。<a href="https://www.laojiang.me/5931.html" target="_blank">插件介绍</a>（关注公众号：<span style="color: red;">老蒋朋友圈</span>）</p>
     <div id="poststuff">
         <div id="post-body" class="metabox-holder columns-2">
             <div id="post-body-content">
