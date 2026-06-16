@@ -1,0 +1,19 @@
+# Copyright (C) 2026 WPCopyRights
+# This file is distributed under the same license as the WPCopyRights plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WPCopyRights 6.10\n"
+"Report-Msgid-Bugs-To: https://www.laojiang.me/\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+msgid "WPCopyRights Anti-Copy Protection"
+msgstr "WPCopyRights Anti-Copy Protection"
+
+#. Description of the plugin
+msgid "Powerful WordPress anti-copy plugin with multiple protection methods."
+msgstr "Powerful WordPress anti-copy plugin with multiple protection methods."

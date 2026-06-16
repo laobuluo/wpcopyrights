@@ -1,0 +1,319 @@
+# Copyright (C) 2026 WPCopyRights
+# This file is distributed under the same license as the WPCopyRights plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WPCopyRights 6.10\n"
+"Report-Msgid-Bugs-To: https://www.laojiang.me/\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+msgid "WPCopyRights Anti-Copy Protection"
+msgstr "WPCopyRights 網站防複製外掛"
+
+#. Description of the plugin
+msgid "Powerful WordPress anti-copy plugin with multiple protection methods."
+msgstr "功能強大的 WordPress 網站防複製外掛，支援多種防護方式。"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "WPCopyRights Settings"
+msgstr "WPCopyRights 設定"
+
+msgid "You do not have sufficient permissions to access this page."
+msgstr "您沒有足夠的權限存取此頁面。"
+
+msgid "Developer tools may be open. Please close them to continue browsing. This site's content is protected."
+msgstr "偵測到您可能已開啟開發者工具，請關閉後再正常瀏覽。本站內容受版權保護。"
+
+msgid "This site cannot close developer tools for you. Please close them manually to continue."
+msgstr "網站無法替您自動關閉瀏覽器開發者工具，請自行關閉後繼續使用。"
+
+msgid "Detection: the visible page height shrank significantly, which may indicate developer tools docked at the bottom. Close the panel or switch to a detached window, then continue browsing."
+msgstr "目前判斷依據：頁面可視高度明顯變小，可能為底部停靠的開發者工具。請關閉開發者工具面板，或改為獨立視窗後再繼續瀏覽。"
+
+msgid "Detection: the visible page width shrank significantly, which may indicate developer tools docked on the side. If you only opened a browser sidebar, vertical tabs, or bookmarks—not developer tools—close the sidebar and click \"Got it\"."
+msgstr "目前判斷依據：頁面可視寬度明顯變小，可能為左右停靠的開發者工具。若您開啟的是瀏覽器側欄、垂直分頁或書籤，而非開發者工具，請關閉側欄後點擊「我知道了」。"
+
+msgid "Notice"
+msgstr "提示"
+
+msgid "Got it"
+msgstr "我知道了"
+
+msgid "Right-click is disabled."
+msgstr "右鍵功能已停用"
+
+msgid "Text selection is disabled."
+msgstr "文字選取功能已停用"
+
+msgid "Image dragging is disabled."
+msgstr "圖片拖曳功能已停用"
+
+msgid "This action has been disabled."
+msgstr "此操作已被停用"
+
+msgid "Copying is disabled."
+msgstr "複製功能已停用"
+
+msgid "Maximum copy attempts exceeded."
+msgstr "已超過最大複製次數限制"
+
+msgid "Content copied with copyright notice."
+msgstr "已複製內容並新增版權資訊"
+
+msgid "Source:"
+msgstr "本文來源："
+
+msgid "Original URL:"
+msgstr "原文連結："
+
+msgid "Copyright notice: This is an original article. Please credit the source when republishing."
+msgstr "版權聲明：本文為原創文章，轉載時請註明來源。"
+
+msgid "Settings saved."
+msgstr "設定已儲存"
+
+msgid "Configure copyright protection here. %s"
+msgstr "在這裡設定版權保護機制。%s"
+
+msgid "Plugin introduction"
+msgstr "外掛介紹"
+
+msgid "Follow WeChat:"
+msgstr "關注公眾號："
+
+msgid "General Settings"
+msgstr "基本設定"
+
+msgid "Enable Protection"
+msgstr "啟用保護"
+
+msgid "Enable content protection"
+msgstr "啟用內容保護功能"
+
+msgid "Protection Features"
+msgstr "保護功能"
+
+msgid "Basic Protection"
+msgstr "基本保護"
+
+msgid "Disable right-click menu"
+msgstr "停用右鍵選單"
+
+msgid "Disable text selection"
+msgstr "禁止選取文字"
+
+msgid "Disable image dragging"
+msgstr "禁止拖曳圖片"
+
+msgid "Block Save Page shortcuts"
+msgstr "禁止頁面另存新檔下載"
+
+msgid "Blocks keyboard shortcuts such as Ctrl+S and ⌘+S. Browser menu \"Save As\" cannot be fully prevented from the page."
+msgstr "攔截透過快捷鍵儲存網頁（如 Ctrl+S、⌘+S）；使用者若使用瀏覽器選單「另存新檔」儲存頁面，網頁端無法徹底禁止。"
+
+msgid "Shortcut Protection"
+msgstr "快捷鍵保護"
+
+msgid "Disable F12 (Developer Tools)"
+msgstr "停用 F12 開發者工具"
+
+msgid "Disable Ctrl+Shift+I (Developer Tools)"
+msgstr "停用 Ctrl+Shift+I（開啟開發者工具）"
+
+msgid "Disable Ctrl+Shift+J (Console)"
+msgstr "停用 Ctrl+Shift+J（開啟主控台）"
+
+msgid "Detect open developer tools and show a notice (heuristic)"
+msgstr "嘗試偵測開發者工具是否已開啟並彈出提醒（啟發式）"
+
+msgid "Cannot detect whether the user opened tools from the browser menu. When enabled, uses window size heuristics to guess that the console/elements panel may be docked, then shows a dismissible notice. Bottom docking is detected by default. If tools stay open, the notice reappears after \"Got it\". The page cannot close developer tools for the user. Detached windows, some browsers, or mobile may not be detected or may trigger false positives."
+msgstr "無法得知使用者是否從瀏覽器選單開啟工具；啟用後透過視窗內外尺寸差等啟發式判斷「主控台／元素面板可能已停靠開啟」，再彈出需手動關閉的提示框。預設僅偵測底部停靠；若開發者工具持續處於開啟狀態，點擊「我知道了」後仍會繼續提醒。網頁無法替使用者自動關閉開發者工具。獨立視窗模式、部分瀏覽器或行動裝置可能偵測不到或出現誤報。"
+
+msgid "Also detect left/right docking (width difference; may false-positive on browser sidebars)"
+msgstr "同時偵測左右兩側停靠（寬度差，易誤判瀏覽器側欄）"
+
+msgid "Requires the option above. Browser sidebars, vertical tabs, and bookmarks also shrink page width and may trigger false notices. Enable only if needed."
+msgstr "需先勾選上一項。瀏覽器側欄、垂直分頁、書籤等也會壓縮頁面寬度，可能誤觸發提醒，請按需啟用。"
+
+msgid "Notice third line (red, custom)"
+msgstr "提醒第三行（紅色，自訂）"
+
+msgid "e.g. Please close developer tools before continuing"
+msgstr "例如：請先關閉開發者工具後再繼續瀏覽"
+
+msgid "Leave empty to hide the red third line. The second line switches automatically by dock position: bottom docking suggests closing the panel or using a detached window; side docking explains possible browser sidebar false positives."
+msgstr "留空則不顯示第三行紅色提醒。彈窗第二行說明會依偵測到的停靠方式自動切換：底部停靠提示關閉面板或改為獨立視窗；兩側停靠會說明可能是瀏覽器側欄誤報。"
+
+msgid "Disable print (Ctrl+P)"
+msgstr "停用列印 (Ctrl+P)"
+
+msgid "Disable view source (Ctrl+U)"
+msgstr "停用檢視原始碼 (Ctrl+U)"
+
+msgid "Disable select all (Ctrl+A)"
+msgstr "停用全選 (Ctrl+A)"
+
+msgid "Disable copy (Ctrl+C)"
+msgstr "停用複製 (Ctrl+C)"
+
+msgid "Disable cut (Ctrl+X)"
+msgstr "停用剪下 (Ctrl+X)"
+
+msgid "Permissions"
+msgstr "權限設定"
+
+msgid "User Permissions"
+msgstr "使用者權限"
+
+msgid "Administrators are exempt"
+msgstr "管理員不受限制"
+
+msgid "Logged-in users are exempt"
+msgstr "登入使用者不受限制"
+
+msgid "Copyright"
+msgstr "版權設定"
+
+msgid "Append copyright notice when copying"
+msgstr "複製時新增版權資訊"
+
+msgid "Customization"
+msgstr "自訂設定"
+
+msgid "Custom notice"
+msgstr "自訂提示"
+
+msgid "Enter a custom notice message"
+msgstr "輸入自訂提示訊息"
+
+msgid "Leave empty for no notice. When filled, visitors see this message when a blocked action is triggered."
+msgstr "留空則不提示；僅在填寫內容時，使用者觸發被禁止的操作才會顯示提示訊息"
+
+msgid "Watermark text"
+msgstr "浮水印文字"
+
+msgid "Enable guest watermark (logged-out users)"
+msgstr "啟用訪客浮水印（未登入使用者）"
+
+msgid "Guests see the guest watermark text below. Style settings are shared with member watermarks."
+msgstr "未登入訪客將顯示下方「訪客浮水印文字」；樣式參數對訪客與登入使用者浮水印共用。"
+
+msgid "Enable logged-in user watermark"
+msgstr "啟用登入使用者浮水印"
+
+msgid "Enable guest or member watermark to expand style and content options."
+msgstr "勾選「訪客浮水印」或「登入使用者浮水印」任一項後，可展開設定樣式與內容"
+
+msgid "Guest watermark text"
+msgstr "訪客浮水印文字"
+
+msgid "e.g. Copyright © example.com"
+msgstr "輸入浮水印文字，例如：版權所有 © example.com"
+
+msgid "Applies to guests only. If empty and member watermark is off, guests see no watermark."
+msgstr "僅對未登入訪客生效；留空且未啟用登入使用者浮水印時，訪客不顯示浮水印"
+
+msgid "Logged-in user watermark"
+msgstr "登入使用者浮水印內容"
+
+msgid "Nickname (shown as @nickname; profile nickname first, else display name)"
+msgstr "使用者暱稱（顯示為 @暱稱，優先個人資料中的暱稱，否則為顯示名稱）"
+
+msgid "Username (shown as @username)"
+msgstr "使用者名稱（顯示為 @使用者名稱）"
+
+msgid "Custom watermark"
+msgstr "自訂浮水印"
+
+msgid "Custom member watermark text"
+msgstr "登入使用者自訂浮水印文字"
+
+msgid "e.g. Members only"
+msgstr "例如：會員專屬內容"
+
+msgid "Used only when \"Custom watermark\" is selected and the user is logged in."
+msgstr "僅在勾選「自訂浮水印」且使用者已登入時生效"
+
+msgid "Font size (px)"
+msgstr "字型大小（px）"
+
+msgid "Font color"
+msgstr "字型顏色"
+
+msgid "e.g. rgb(0,0,0) or #000000"
+msgstr "例如：rgb(0,0,0) 或 #000000"
+
+msgid "Supports HEX (#RRGGBB) and RGB (rgb(r,g,b) / rgba(r,g,b,a))."
+msgstr "支援 HEX（#RRGGBB）與 RGB（rgb(r,g,b) / rgba(r,g,b,a)）。"
+
+msgid "Rotation angle (-90 to 90)"
+msgstr "傾斜角度（-90 到 90）"
+
+msgid "Opacity (0.01 - 1)"
+msgstr "透明度（0.01 - 1）"
+
+msgid "Horizontal spacing (px)"
+msgstr "水平間距（px）"
+
+msgid "Vertical spacing (px)"
+msgstr "垂直間距（px）"
+
+msgid "Watermark preview (smaller spacing = denser pattern)"
+msgstr "浮水印預覽效果（間距越小越密集）"
+
+msgid "Exclude pages"
+msgstr "排除頁面"
+
+msgid "Page IDs, comma-separated"
+msgstr "輸入頁面 ID，以逗號分隔"
+
+msgid "Protection is disabled on these pages. Enter page IDs separated by commas, e.g. 1,2,3"
+msgstr "這些頁面將不會啟用保護功能，輸入頁面 ID 並以英文逗號分隔，如：1,2,3"
+
+msgid "Exclude posts"
+msgstr "排除文章"
+
+msgid "Post IDs, comma-separated"
+msgstr "輸入文章 ID，以逗號分隔"
+
+msgid "Protection is disabled on these posts. Enter post IDs separated by commas, e.g. 1,2,3"
+msgstr "這些文章將不會啟用保護功能，輸入文章 ID 並以英文逗號分隔，如：1,2,3"
+
+msgid "Exclude categories"
+msgstr "排除分類"
+
+msgid "Category IDs, comma-separated"
+msgstr "輸入分類 ID，以逗號分隔"
+
+msgid "Protection is disabled for these categories. Enter category IDs separated by commas, e.g. 1,2,3"
+msgstr "這些分類將不會啟用保護功能，輸入分類 ID 並以英文逗號分隔，如：1,2,3"
+
+msgid "Follow Us"
+msgstr "關注我們"
+
+msgid "Lezaiyun WeChat QR code"
+msgstr "樂在雲微信公眾號 QR Code"
+
+msgid "Follow Lezaiyun for tutorials and update notices."
+msgstr "關注樂在雲，獲取外掛教學與更新通知"
+
+msgid "Lezaiyun Studio"
+msgstr "樂在雲工作室"
+
+msgid "By"
+msgstr "By"
+
+msgid "Laojiang"
+msgstr "老蔣"
+
+msgid "@username"
+msgstr "@使用者名稱"
+
+msgid "@nickname"
+msgstr "@暱稱"

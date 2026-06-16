@@ -1,0 +1,48 @@
+name: Bug report
+description: 提交插件问题反馈
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 清晰描述你遇到的问题
+      placeholder: 发生了什么？期望是什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: input
+    id: wp_version
+    attributes:
+      label: WordPress 版本
+      placeholder: 例如 6.6.1
+    validations:
+      required: true
+
+  - type: input
+    id: php_version
+    attributes:
+      label: PHP 版本
+      placeholder: 例如 8.1
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: 插件版本
+      placeholder: 例如 6.10
+    validations:
+      required: true
